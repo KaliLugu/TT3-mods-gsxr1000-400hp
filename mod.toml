@@ -1,0 +1,9 @@
+format = 1
+id = "gsxr1000_400ch"
+nom = "GSX-R1000R 400 ch"
+version = "1"
+auteurs = []
+description = "GSX-R1000R a 400 ch, transmission allongee."
+teste_en_jeu = false
+dependances = []
+incompatibles = []

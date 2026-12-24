@@ -1,0 +1,40 @@
+format = 2
+id = "gsxr1000_400ch"
+nom = "GSX-R1000R 400 ch"
+version = "2"
+auteurs = []
+description = "GSX-R1000R à 400 ch (réglable), boîte décalée et transmission allongée."
+teste_en_jeu = false
+dependances = []
+incompatibles = []
+
+[dll]
+ajoutees = []
+modifiees = []
+
+[options.puissance_ch]
+type = "entier"
+defaut = 400
+min = 100
+max = 1000
+description = "Puissance maxi en ch (199 d'origine). Le couple est mis à l'échelle, la forme de la courbe reste."
+
+[options.boite]
+type = "choix"
+valeurs = ["decalee", "origine"]
+defaut = "decalee"
+description = "decalee : 1re supprimée, 6e à 1,000 (départ plus long, pointe plus haute). origine : rapports du jeu."
+
+[options.rapport_final]
+type = "reel"
+defaut = 3.52
+min = 2.0
+max = 6.0
+description = "Transmission finale (4,373 d'origine). Plus bas : vitesse plus haute à chaque rapport."
+
+[options.vitesse_max_kmh]
+type = "entier"
+defaut = 450
+min = 200
+max = 600
+description = "Plafond de vitesse de la simulation (335 d'origine)."
